@@ -154,6 +154,14 @@ export default function CompareReleases() {
               Release Comparison
             </h2>
           </div>
+          <Link
+            to={`https://github.com/electron/electron/compare/v${fromVersion}...v${toVersion}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-[#0366d6] dark:text-[#58a6ff] hover:text-[#0550ae] dark:hover:text-[#9feaf9] transition-colors underline decoration-dotted underline-offset-2"
+          >
+            View full commit log
+          </Link>
         </div>
 
         <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden p-4">
